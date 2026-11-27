@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-darkBg text-slate-100 font-sans antialiased;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(124, 58, 237, 0.05) 0px, transparent 50%),
+      radial-gradient(at 50% 0%, rgba(59, 130, 246, 0.04) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(197, 255, 0, 0.02) 0px, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+/* Custom Glassmorphism Panels */
+.glass {
+  background: rgba(18, 20, 28, 0.6);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.glass-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-hover:hover {
+  background: rgba(26, 29, 41, 0.8);
+  border-color: rgba(197, 255, 0, 0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.6), 0 0 15px -3px rgba(197, 255, 0, 0.1);
+}
+
+.glass-header {
+  background: rgba(9, 10, 15, 0.75);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Glow Utilities */
+.glow-purple {
+  box-shadow: 0 0 30px rgba(124, 58, 237, 0.2);
+}
+
+.glow-yellow {
+  box-shadow: 0 0 30px rgba(197, 255, 0, 0.15);
+}
+
+.glow-blue {
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.15);
+}
+
+/* Neon Text Glow */
+.text-glow-yellow {
+  text-shadow: 0 0 8px rgba(197, 255, 0, 0.4);
+}
+
+.text-glow-purple {
+  text-shadow: 0 0 8px rgba(124, 58, 237, 0.4);
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090a0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1e28;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2b2e3c;
+}
+
+/* Form inputs styling */
+.form-input {
+  @apply w-full bg-slate-950/80 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-accentYellow focus:border-transparent transition-all duration-300;
+}
+
+.btn-primary {
+  @apply bg-accentYellow hover:bg-accentYellowHover text-black font-extrabold px-6 py-3 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed shadow-[0_4px_20px_rgba(197,255,0,0.2)] hover:shadow-[0_4px_25px_rgba(197,255,0,0.35)] active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-slate-900 hover:bg-slate-800 text-slate-100 font-bold px-6 py-3 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 border border-slate-800 hover:border-slate-700 active:scale-95;
+}
+
+.btn-outline {
+  @apply bg-transparent hover:bg-white/5 text-slate-200 font-bold px-6 py-3 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 border border-slate-700 hover:border-slate-600 active:scale-95;
+}
